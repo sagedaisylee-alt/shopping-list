@@ -1,0 +1,30 @@
+# 환경 변수 / 비밀 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+config.local.*
+
+# Claude Code 로컬 설정
+.claude/settings.local.json
+
+# 의존성 / 빌드 결과물
+node_modules/
+dist/
+build/
+
+# 로그
+*.log
+npm-debug.log*
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
